@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: raw
+    database: DEMODBT
+    schema: PUBLIC
+    tables:
+      - name: resellertablefinal
+      - name: salesdata
